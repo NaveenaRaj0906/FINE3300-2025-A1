@@ -1,7 +1,7 @@
 """
-Naveena Rajcumar 220285722: FINE 3300 ASSINGMENT #1 
-PART 1: Morgage Payment 
-Theis program incorporates a mortgage payment class of which will embody a payment function that would take input from the user 
+Naveena Rajcumar 220285722: FINE 3300 ASSIGNMENT #1 
+PART 1: Mortgage Payment 
+This program incorporates a mortgage payment class of which will embody a payment function that would take input from the user 
 and calculate their mortgage payment 
 note: the interest rate that it collects from the user is compounded semi-annually, therefore it is important to find the EAR and then 
 use that rate to find the period rates for usage in the pmt formula  
